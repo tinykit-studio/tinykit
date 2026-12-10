@@ -14,6 +14,15 @@ tinykit can be deployed to any Node.js host. Choose the option that fits your ne
 
 **[→ Railway Deployment Guide](./railway/README.md)**
 
+### Floo - Deploy with your agent
+**Best for:** Agent-managed deployment, managed infrastructure
+
+- ✅ Deploy and manage through the Floo MCP server
+- ✅ Managed hosting, secrets, and logs
+- ✅ Persistent storage for PocketBase data and workspace
+
+**[→ Floo Deployment Guide](./floo/README.md)**
+
 ## 🐳 Self-Hosted
 
 ### Docker - Universal
@@ -48,6 +57,7 @@ tinykit can be deployed to any Node.js host. Choose the option that fits your ne
 | Platform | Difficulty | Cost/mo | Pros | Cons |
 |----------|-----------|---------|------|------|
 | **Railway** | ⭐ Easy | $5-10 | Managed, simple, volumes | Slightly pricier |
+| **Floo** | ⭐ Easy | Usage-based | Agent-managed via MCP, managed hosting | Needs an MCP-capable agent |
 | **Docker (VPS)** | ⭐⭐ Medium | $6-15 | Full control, portable | Manual setup, maintenance |
 | **Fly.io** | ⭐⭐ Medium | $5-10 | Global, fast | CLI required |
 | **Vercel** | ⭐⭐⭐ Hard | $0-20 | Free tier, fast | Serverless limits |
@@ -55,6 +65,8 @@ tinykit can be deployed to any Node.js host. Choose the option that fits your ne
 ## Which Should I Choose?
 
 **Just want it working fast?** → Railway
+
+**Want your agent to deploy and manage it?** → Floo
 
 **Want full control / already have a VPS?** → Docker
 
